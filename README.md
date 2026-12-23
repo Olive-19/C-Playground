@@ -6,6 +6,8 @@
 
 Welcome to my personal collection of C Projects! This repository houses a variety of console-based applications, classic games, utilities and problem-solvers that I built back in my first-year of College to strengthen my foundations in C programming language.
 
+---
+
 ### Project Directory & Overview
 
 ---
